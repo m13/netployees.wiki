@@ -10,19 +10,17 @@
 - [ ] doc
 - [ ] linter
 
-# Dockerize
+# DB Graph (neo4j)
 
-# DB Graph
-
-https://neo4j.com/
+- DOC https://neo4j.com/docs/cypher-manual/current/introduction/#cypher-introduction
+- [x] http://localhost:7474/browser/
+- [x] https://github.com/neo4j/neo4j-javascript-driver#usage-examples
 
 
 # UI
 
-https://neo4j.com/graph-visualization-neo4j/
+- DOC https://neo4j.com/developer/graph-visualization/
 
-
-# DB Metadata
 
 # Filter: by time
 
